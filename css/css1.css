@@ -1,0 +1,100 @@
+body{
+    min-height: 100vh;
+    background: linear-gradient(to right top, #a1a1a1,#1e95ea,#00d1e3,#00e7a2,#a8eb12);
+}
+.body{
+    min-height: 100vh;
+    background: linear-gradient(to right top, #a1a1a1,#04d5fe,#00d1e3,#066df4,#6209ef);
+}
+.form{
+    background: #989898ce;
+    width: 350px;
+    height: 580px;
+    padding: 75px 50px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+h1{
+    text-align: center;
+    margin-bottom: 45px;
+    color: white;
+    font-size: 40px;
+}
+.textBoxdiv{
+    border-bottom: 2px solid white;
+    position: relative;
+    margin: 35px 0;
+}
+.textBoxdiv input{
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: white;
+    height: 30px;
+    font-size: 20px;
+}
+.loginBtn{
+    height: 45px;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: linear-gradient(to right top, #a1a1a1,#84b4d7,#00d1e3,#00e7a2,#a8eb12);
+    background-size: 200%;
+    color: white;
+    font-size: 15px;
+ }
+ .loginBtn:hover{
+    background-position: right;
+    font-size: 17px;
+ }
+ .signup{
+    color: white;
+    margin-top: 45px;
+    text-align: center;
+ }
+ .signup a{
+    color: black;
+ }
+
+ /* CSS for Food Menu */
+.food-menu{
+    background-color: #ececec;
+    padding: 2% 0;
+}
+.food-menu-box{
+    width: 43%;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.food-menu-img{
+    width: 20%;
+    float: left;
+}
+
+.food-menu-desc{
+    width: 70%;
+    float: left;
+    margin-left: 8%;
+}
+
+.food-price{
+    font-size: 1.2rem;
+    margin: 2% 0;
+}
+.food-detail{
+    font-size: 1rem;
+    color: #747d8c;
+}
+.img-responsive{
+    width: 100%;
+}
+.img-curve{
+    border-radius: 15px;
+}
